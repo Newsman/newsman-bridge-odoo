@@ -1,7 +1,7 @@
 {
     "name": "NewsMAN Connector - Sales",
     "summary": "Send confirmed sales orders to NewsMAN remarketing",
-    "version": "20.0.1.0.0",
+    "version": "19.0.1.0.0",
     "category": "Marketing/Email Marketing",
     "author": "NewsMAN",
     "website": "https://www.newsman.com",

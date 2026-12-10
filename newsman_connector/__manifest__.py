@@ -12,7 +12,7 @@ Connects Odoo with NewsMAN (email and SMS marketing).
 * With Sales installed, confirmed orders are sent to NewsMAN remarketing.
 * With Website installed, the NewsMAN tracking script is added to the pages.
 """,
-    "version": "20.0.1.0.0",
+    "version": "19.0.1.0.0",
     "category": "Marketing/Email Marketing",
     "author": "NewsMAN",
     "website": "https://www.newsman.com",
