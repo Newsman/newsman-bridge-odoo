@@ -1,7 +1,7 @@
 {
     "name": "NewsMAN Connector - Website",
     "summary": "Add the NewsMAN tracking script to the website",
-    "version": "20.0.1.0.0",
+    "version": "18.0.1.0.0",
     "category": "Marketing/Email Marketing",
     "author": "NewsMAN",
     "website": "https://www.newsman.com",
