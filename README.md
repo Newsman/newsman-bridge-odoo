@@ -36,12 +36,6 @@ need are there.
    pip install newsman-sdk
    ```
 
-   Until it is on PyPI, install it from GitHub:
-
-   ```
-   pip install "git+https://github.com/Newsman/newsman-sdk-python"
-   ```
-
    Without it Odoo refuses to install the module and says that the external dependency
    `newsman-sdk` is not met.
 
