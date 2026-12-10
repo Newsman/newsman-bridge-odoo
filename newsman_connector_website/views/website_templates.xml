@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="layout" inherit_id="website.layout" name="NewsMAN tracking script">
+        <xpath expr="//head" position="inside">
+            <t t-out="website._newsman_tracking(product, order)"/>
+        </xpath>
+    </template>
+</odoo>

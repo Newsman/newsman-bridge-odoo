@@ -1,0 +1,377 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* newsman_connector
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: NewsMAN Connector for Odoo\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-09 08:41+0000\n"
+"PO-Revision-Date: 2026-12-09 08:41+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ro\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=3; plural=(n==1 ? 0 : (n==0 || (n%100 > 0 && n%100 < 20)) ? 1 : 2);\n"
+
+#. module: newsman_connector
+#. odoo-python
+#: code:addons/newsman_connector/models/res_config_settings.py:0
+msgid "%s contact(s) sent to NewsMAN."
+msgstr "%s contact(e) trimis(e) la NewsMAN."
+
+#. module: newsman_connector
+#: model_terms:ir.ui.view,arch_db:newsman_connector.res_config_settings_view_form
+msgid ""
+"A long random text that is part of the webhook address. NewsMAN does not "
+"sign its calls: the secret is what proves a call comes from NewsMAN, so keep"
+" the address private."
+msgstr ""
+"Un text lung, aleatoriu, care face parte din adresa webhook-ului. NewsMAN nu"
+" își semnează apelurile: secretul dovedește că un apel vine de la NewsMAN, "
+"așa că păstrați adresa privată."
+
+#. module: newsman_connector
+#: model_terms:ir.ui.view,arch_db:newsman_connector.res_config_settings_view_form
+msgid "API key"
+msgstr "Cheie API"
+
+#. module: newsman_connector
+#: model_terms:ir.ui.view,arch_db:newsman_connector.res_config_settings_view_form
+msgid "Account"
+msgstr "Cont"
+
+#. module: newsman_connector
+#: model:ir.model.fields,field_description:newsman_connector.field_ir_mail_server__smtp_authentication
+msgid "Authenticate with"
+msgstr "Autentificare cu"
+
+#. module: newsman_connector
+#. odoo-python
+#: code:addons/newsman_connector/models/res_config_settings.py:0
+msgid "Choose the NewsMAN list first."
+msgstr "Alegeți mai întâi lista NewsMAN."
+
+#. module: newsman_connector
+#. odoo-python
+#: code:addons/newsman_connector/models/newsman_connector.py:0
+msgid "Choose the NewsMAN list in Settings > NewsMAN first."
+msgstr "Alegeți mai întâi lista NewsMAN în Setări > NewsMAN."
+
+#. module: newsman_connector
+#: model:ir.model,name:newsman_connector.model_res_config_settings
+msgid "Config Settings"
+msgstr "Setări de configurare"
+
+#. module: newsman_connector
+#. odoo-python
+#: code:addons/newsman_connector/models/ir_mail_server.py:0
+msgid ""
+"Connection Test Failed! Here is what we got instead:\n"
+" %s"
+msgstr ""
+"Testul conexiunii a eșuat! Iată ce am primit în schimb:\n"
+" %s"
+
+#. module: newsman_connector
+#. odoo-python
+#: code:addons/newsman_connector/models/ir_mail_server.py:0
+msgid "Connection Test Successful!"
+msgstr "Testul conexiunii a reușit!"
+
+#. module: newsman_connector
+#: model:ir.model,name:newsman_connector.model_res_partner
+msgid "Contact"
+msgstr "Contact"
+
+#. module: newsman_connector
+#: model_terms:ir.ui.view,arch_db:newsman_connector.res_config_settings_view_form
+msgid "Contacts"
+msgstr "Contacte"
+
+#. module: newsman_connector
+#: model:ir.model,website_form_label:newsman_connector.model_res_partner
+msgid "Create a Customer"
+msgstr "Creați un client"
+
+#. module: newsman_connector
+#: model:ir.model.fields,field_description:newsman_connector.field_ir_mail_server__display_name
+#: model:ir.model.fields,field_description:newsman_connector.field_newsman_connector__display_name
+#: model:ir.model.fields,field_description:newsman_connector.field_res_config_settings__display_name
+#: model:ir.model.fields,field_description:newsman_connector.field_res_partner__display_name
+msgid "Display Name"
+msgstr "Nume afișat"
+
+#. module: newsman_connector
+#: model_terms:ir.ui.view,arch_db:newsman_connector.res_config_settings_view_form
+msgid ""
+"Every hour, the contacts changed since the last run are sent to the list. "
+"Contacts without an email and blacklisted emails are never sent."
+msgstr ""
+"În fiecare oră, contactele modificate de la ultima rulare sunt trimise în "
+"listă. Contactele fără email și adresele aflate pe lista neagră nu sunt "
+"trimise niciodată."
+
+#. module: newsman_connector
+#: model_terms:ir.ui.view,arch_db:newsman_connector.res_config_settings_view_form
+msgid "From NewsMAN, Account > API, in the form \"user id-api key\"."
+msgstr "Din NewsMAN, Cont > API, în forma \"id utilizator-cheie api\"."
+
+#. module: newsman_connector
+#: model:ir.model.fields,help:newsman_connector.field_res_config_settings__newsman_remarketing_id
+msgid "From NewsMAN, Settings > Remarketing: four parts joined by dashes."
+msgstr "Din NewsMAN, Setări > Remarketing: patru părți unite prin cratimă."
+
+#. module: newsman_connector
+#: model_terms:ir.ui.view,arch_db:newsman_connector.res_config_settings_view_form
+msgid "Get it from NewsMAN"
+msgstr "Obțineți-o din NewsMAN"
+
+#. module: newsman_connector
+#: model_terms:ir.ui.view,arch_db:newsman_connector.res_config_settings_view_form
+msgid "Give this address to NewsMAN as the webhook of the list:"
+msgstr "Dați această adresă în NewsMAN ca webhook al listei:"
+
+#. module: newsman_connector
+#: model:ir.model.fields,field_description:newsman_connector.field_ir_mail_server__id
+#: model:ir.model.fields,field_description:newsman_connector.field_newsman_connector__id
+#: model:ir.model.fields,field_description:newsman_connector.field_res_config_settings__id
+#: model:ir.model.fields,field_description:newsman_connector.field_res_partner__id
+msgid "ID"
+msgstr "ID"
+
+#. module: newsman_connector
+#: model_terms:ir.ui.view,arch_db:newsman_connector.res_config_settings_view_form
+msgid "Last sent:"
+msgstr "Ultima trimitere:"
+
+#. module: newsman_connector
+#: model:ir.model.fields,field_description:newsman_connector.field_res_config_settings__newsman_contacts_result
+msgid "Last time contacts were sent"
+msgstr "Ultima trimitere a contactelor"
+
+#. module: newsman_connector
+#: model_terms:ir.ui.view,arch_db:newsman_connector.res_config_settings_view_form
+msgid "List"
+msgstr "Listă"
+
+#. module: newsman_connector
+#: model:ir.model,name:newsman_connector.model_ir_mail_server
+msgid "Mail Server"
+msgstr "Server de email"
+
+#. module: newsman_connector
+#: model_terms:ir.ui.view,arch_db:newsman_connector.res_config_settings_view_form
+msgid "Make a new secret"
+msgstr "Generați un secret nou"
+
+#. module: newsman_connector
+#: model_terms:ir.ui.view,arch_db:newsman_connector.res_config_settings_view_form
+msgid "NewsMAN"
+msgstr "NewsMAN"
+
+#. module: newsman_connector
+#: model:ir.model.fields.selection,name:newsman_connector.selection__ir_mail_server__smtp_authentication__newsman
+msgid "NewsMAN API"
+msgstr "NewsMAN API"
+
+#. module: newsman_connector
+#: model:ir.model.fields,field_description:newsman_connector.field_res_config_settings__newsman_api_token
+msgid "NewsMAN API key"
+msgstr "Cheie API NewsMAN"
+
+#. module: newsman_connector
+#: model:ir.model.fields,field_description:newsman_connector.field_res_config_settings__newsman_smtp_account_id
+msgid "NewsMAN SMTP account ID"
+msgstr "ID cont SMTP NewsMAN"
+
+#. module: newsman_connector
+#: model:ir.model,name:newsman_connector.model_newsman_connector
+msgid "NewsMAN connector"
+msgstr "Conector NewsMAN"
+
+#. module: newsman_connector
+#: model:ir.model.fields,field_description:newsman_connector.field_res_config_settings__newsman_list_id
+msgid "NewsMAN list"
+msgstr "Listă NewsMAN"
+
+#. module: newsman_connector
+#: model:ir.model.fields,field_description:newsman_connector.field_res_config_settings__newsman_remarketing_id
+msgid "NewsMAN remarketing ID"
+msgstr "ID remarketing NewsMAN"
+
+#. module: newsman_connector
+#: model:ir.model.fields,field_description:newsman_connector.field_res_config_settings__newsman_webhook_url
+msgid "NewsMAN webhook address"
+msgstr "Adresă webhook NewsMAN"
+
+#. module: newsman_connector
+#: model:ir.model.fields,field_description:newsman_connector.field_res_config_settings__newsman_webhook_secret
+msgid "NewsMAN webhook secret"
+msgstr "Secret webhook NewsMAN"
+
+#. module: newsman_connector
+#: model:ir.actions.server,name:newsman_connector.ir_cron_sync_contacts_ir_actions_server
+msgid "NewsMAN: send changed contacts"
+msgstr "NewsMAN: trimite contactele modificate"
+
+#. module: newsman_connector
+#: model_terms:ir.ui.view,arch_db:newsman_connector.res_config_settings_view_form
+msgid ""
+"Odoo sends its email through NewsMAN when an outgoing mail server of the "
+"kind \"NewsMAN API\" exists. Fill this in only when the list has several "
+"SMTP accounts."
+msgstr ""
+"Odoo își trimite emailurile prin NewsMAN când există un server de email de "
+"ieșire de tipul \"NewsMAN API\". Completați câmpul doar când lista are mai "
+"multe conturi SMTP."
+
+#. module: newsman_connector
+#: model:ir.model.fields,help:newsman_connector.field_res_config_settings__newsman_smtp_account_id
+msgid ""
+"Only when the list has several SMTP accounts: the ID shown with the SMTP "
+"settings in NewsMAN. It is used by an outgoing mail server of the kind "
+"NewsMAN API."
+msgstr ""
+"Doar când lista are mai multe conturi SMTP: ID-ul afișat la setările SMTP "
+"din NewsMAN. Este folosit de un server de email de ieșire de tipul NewsMAN "
+"API."
+
+#. module: newsman_connector
+#: model_terms:ir.ui.view,arch_db:newsman_connector.res_config_settings_view_form
+msgid "Outgoing email"
+msgstr "Email de ieșire"
+
+#. module: newsman_connector
+#: model_terms:ir.ui.view,arch_db:newsman_connector.res_config_settings_view_form
+msgid "Outgoing mail servers"
+msgstr "Servere de email de ieșire"
+
+#. module: newsman_connector
+#: model:ir.model.fields,field_description:newsman_connector.field_res_config_settings__newsman_webhook_enabled
+msgid "Receive events from NewsMAN"
+msgstr "Primește evenimente de la NewsMAN"
+
+#. module: newsman_connector
+#: model_terms:ir.ui.view,arch_db:newsman_connector.res_config_settings_view_form
+msgid "Remarketing ID"
+msgstr "ID remarketing"
+
+#. module: newsman_connector
+#. odoo-python
+#: code:addons/newsman_connector/models/newsman_connector.py:0
+msgid "Reported by NewsMAN: %s"
+msgstr "Raportat de NewsMAN: %s"
+
+#. module: newsman_connector
+#: model_terms:ir.ui.view,arch_db:newsman_connector.res_config_settings_view_form
+msgid "SMTP account ID"
+msgstr "ID cont SMTP"
+
+#. module: newsman_connector
+#: model_terms:ir.ui.view,arch_db:newsman_connector.res_config_settings_view_form
+msgid "Save the key and load the lists"
+msgstr "Salvați cheia și încărcați listele"
+
+#. module: newsman_connector
+#: model_terms:ir.ui.view,arch_db:newsman_connector.res_config_settings_view_form
+msgid "Send all contacts"
+msgstr "Trimite toate contactele"
+
+#. module: newsman_connector
+#: model:ir.model.fields,field_description:newsman_connector.field_res_config_settings__newsman_sync_contacts
+msgid "Send contacts to NewsMAN"
+msgstr "Trimite contactele la NewsMAN"
+
+#. module: newsman_connector
+#: model_terms:ir.ui.view,arch_db:newsman_connector.res_config_settings_view_form
+msgid "Send every contact that has an email to the NewsMAN list?"
+msgstr "Trimiteți în lista NewsMAN toate contactele care au email?"
+
+#. module: newsman_connector
+#. odoo-python
+#: code:addons/newsman_connector/models/ir_mail_server.py:0
+msgid ""
+"Send through the NewsMAN transactional API, with the API key and the list of"
+" Settings > NewsMAN. No SMTP connection is made."
+msgstr ""
+"Trimite prin API-ul tranzacțional NewsMAN, cu cheia API și lista din Setări "
+"> NewsMAN. Nu se deschide nicio conexiune SMTP."
+
+#. module: newsman_connector
+#: model_terms:ir.ui.view,arch_db:newsman_connector.res_config_settings_view_form
+msgid ""
+"Sends every contact with an email to the list now. Use it once, for the "
+"contacts that were here before the connector."
+msgstr ""
+"Trimite acum în listă toate contactele care au email. Folosiți-l o singură "
+"dată, pentru contactele existente înainte de conector."
+
+#. module: newsman_connector
+#. odoo-python
+#: code:addons/newsman_connector/models/newsman_connector.py:0
+msgid "Set the NewsMAN API key in Settings > NewsMAN first."
+msgstr "Setați mai întâi cheia API NewsMAN în Setări > NewsMAN."
+
+#. module: newsman_connector
+#: model_terms:ir.ui.view,arch_db:newsman_connector.res_config_settings_view_form
+msgid "Sync now"
+msgstr "Sincronizează acum"
+
+#. module: newsman_connector
+#. odoo-python
+#: code:addons/newsman_connector/models/ir_mail_server.py:0
+msgid "The NewsMAN account has no list with the id %s."
+msgstr "Contul NewsMAN nu are nicio listă cu id-ul %s."
+
+#. module: newsman_connector
+#: model_terms:ir.ui.view,arch_db:newsman_connector.res_config_settings_view_form
+msgid "The NewsMAN list the contacts and the orders are sent to."
+msgstr "Lista NewsMAN în care sunt trimise contactele și comenzile."
+
+#. module: newsman_connector
+#: model_terms:ir.ui.view,arch_db:newsman_connector.res_config_settings_view_form
+msgid "The current webhook address stops working. Continue?"
+msgstr "Adresa actuală a webhook-ului nu va mai funcționa. Continuați?"
+
+#. module: newsman_connector
+#: model:ir.model.fields,help:newsman_connector.field_res_config_settings__newsman_api_token
+msgid "The key from NewsMAN, Account > API, in the form \"<user id>-<api key>\"."
+msgstr "Cheia din NewsMAN, Cont > API, în forma \"<id utilizator>-<cheie api>\"."
+
+#. module: newsman_connector
+#: model:ir.model.fields,help:newsman_connector.field_res_config_settings__newsman_list_id
+msgid "The list the contacts and the orders are sent to."
+msgstr "Lista în care sunt trimise contactele și comenzile."
+
+#. module: newsman_connector
+#. odoo-python
+#: code:addons/newsman_connector/models/ir_mail_server.py:0
+msgid "The server \"%s\" cannot be used because it is archived."
+msgstr "Serverul \"%s\" nu poate fi folosit pentru că este arhivat."
+
+#. module: newsman_connector
+#: model_terms:ir.ui.view,arch_db:newsman_connector.res_config_settings_view_form
+msgid ""
+"Unsubscribes, spam complaints and hard bounces reported by NewsMAN are added"
+" to the email blacklist."
+msgstr ""
+"Dezabonările, reclamațiile de spam și adresele invalide (hard bounce) "
+"raportate de NewsMAN sunt adăugate pe lista neagră de email."
+
+#. module: newsman_connector
+#: model_terms:ir.ui.view,arch_db:newsman_connector.res_config_settings_view_form
+msgid "Used by the tracking script of the website and by the orders."
+msgstr "Folosit de scriptul de urmărire al site-ului și de comenzi."
+
+#. module: newsman_connector
+#: model_terms:ir.ui.view,arch_db:newsman_connector.res_config_settings_view_form
+msgid "Webhook"
+msgstr "Webhook"
+
+#. module: newsman_connector
+#: model_terms:ir.ui.view,arch_db:newsman_connector.res_config_settings_view_form
+msgid "Webhook secret"
+msgstr "Secret webhook"

@@ -1,0 +1,113 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* newsman_connector_sale
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: NewsMAN Connector for Odoo\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-09 08:41+0000\n"
+"PO-Revision-Date: 2026-12-09 08:41+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ro\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=3; plural=(n==1 ? 0 : (n==0 || (n%100 > 0 && n%100 < 20)) ? 1 : 2);\n"
+
+#. module: newsman_connector_sale
+#. odoo-python
+#: code:addons/newsman_connector_sale/models/res_config_settings.py:0
+msgid "%(sent)s order(s) sent to NewsMAN, %(failed)s not sent."
+msgstr "%(sent)s comandă(i) trimisă(e) la NewsMAN, %(failed)s netrimisă(e)."
+
+#. module: newsman_connector_sale
+#: model:ir.model,name:newsman_connector_sale.model_res_config_settings
+msgid "Config Settings"
+msgstr "Setări de configurare"
+
+#. module: newsman_connector_sale
+#: model:ir.model.fields,field_description:newsman_connector_sale.field_res_config_settings__display_name
+#: model:ir.model.fields,field_description:newsman_connector_sale.field_sale_order__display_name
+msgid "Display Name"
+msgstr "Nume afișat"
+
+#. module: newsman_connector_sale
+#: model_terms:ir.ui.view,arch_db:newsman_connector_sale.res_config_settings_view_form
+msgid ""
+"Every hour, the confirmed sales orders changed since the last run are sent "
+"to NewsMAN remarketing, and so is the new status of the orders sent before "
+"(a cancelled order, for example)."
+msgstr ""
+"În fiecare oră, comenzile de vânzare confirmate și modificate de la ultima "
+"rulare sunt trimise la remarketingul NewsMAN, la fel și noul status al "
+"comenzilor trimise anterior (de exemplu o comandă anulată)."
+
+#. module: newsman_connector_sale
+#: model:ir.model.fields,field_description:newsman_connector_sale.field_res_config_settings__id
+#: model:ir.model.fields,field_description:newsman_connector_sale.field_sale_order__id
+msgid "ID"
+msgstr "ID"
+
+#. module: newsman_connector_sale
+#: model_terms:ir.ui.view,arch_db:newsman_connector_sale.res_config_settings_view_form
+msgid "Last sent:"
+msgstr "Ultima trimitere:"
+
+#. module: newsman_connector_sale
+#: model:ir.model.fields,field_description:newsman_connector_sale.field_res_config_settings__newsman_orders_result
+msgid "Last time orders were sent"
+msgstr "Ultima trimitere a comenzilor"
+
+#. module: newsman_connector_sale
+#: model:ir.actions.server,name:newsman_connector_sale.ir_cron_sync_orders_ir_actions_server
+msgid "NewsMAN: send changed orders"
+msgstr "NewsMAN: trimite comenzile modificate"
+
+#. module: newsman_connector_sale
+#: model_terms:ir.ui.view,arch_db:newsman_connector_sale.res_config_settings_view_form
+msgid "Orders"
+msgstr "Comenzi"
+
+#. module: newsman_connector_sale
+#: model:ir.model,name:newsman_connector_sale.model_sale_order
+msgid "Sales Order"
+msgstr "Comandă de vânzare"
+
+#. module: newsman_connector_sale
+#: model_terms:ir.ui.view,arch_db:newsman_connector_sale.res_config_settings_view_form
+msgid "Send all orders"
+msgstr "Trimite toate comenzile"
+
+#. module: newsman_connector_sale
+#: model_terms:ir.ui.view,arch_db:newsman_connector_sale.res_config_settings_view_form
+msgid "Send every confirmed sales order to NewsMAN?"
+msgstr "Trimiteți la NewsMAN toate comenzile de vânzare confirmate?"
+
+#. module: newsman_connector_sale
+#: model:ir.model.fields,field_description:newsman_connector_sale.field_res_config_settings__newsman_sync_orders
+msgid "Send orders to NewsMAN"
+msgstr "Trimite comenzile la NewsMAN"
+
+#. module: newsman_connector_sale
+#: model_terms:ir.ui.view,arch_db:newsman_connector_sale.res_config_settings_view_form
+msgid ""
+"Sends every confirmed sales order to NewsMAN now. Use it once, for the "
+"orders that were here before the connector."
+msgstr ""
+"Trimite acum la NewsMAN toate comenzile de vânzare confirmate. Folosiți-l o "
+"singură dată, pentru comenzile existente înainte de conector."
+
+#. module: newsman_connector_sale
+#: model:ir.model.fields,field_description:newsman_connector_sale.field_sale_order__newsman_status
+msgid "Status sent to NewsMAN"
+msgstr "Status trimis la NewsMAN"
+
+#. module: newsman_connector_sale
+#: model:ir.model.fields,help:newsman_connector_sale.field_sale_order__newsman_status
+msgid ""
+"The status NewsMAN last received for the order; empty while it was not sent."
+msgstr ""
+"Ultimul status al comenzii primit de NewsMAN; gol cât timp comanda nu a fost"
+" trimisă."

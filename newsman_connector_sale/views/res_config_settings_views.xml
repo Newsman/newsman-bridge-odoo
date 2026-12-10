@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="res_config_settings_view_form" model="ir.ui.view">
+        <field name="name">res.config.settings.view.form.inherit.newsman_connector_sale</field>
+        <field name="model">res.config.settings</field>
+        <field name="inherit_id" ref="newsman_connector.res_config_settings_view_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//block[@name='newsman_contacts']" position="after">
+                <block title="Orders" name="newsman_orders">
+                    <setting help="Every hour, the confirmed sales orders changed since the last run are sent to NewsMAN remarketing, and so is the new status of the orders sent before (a cancelled order, for example).">
+                        <field name="newsman_sync_orders"/>
+                        <div class="text-muted" invisible="not newsman_orders_result">
+                            Last sent: <field name="newsman_orders_result" class="oe_inline"/>
+                        </div>
+                    </setting>
+                    <setting string="Send all orders"
+                             help="Sends every confirmed sales order to NewsMAN now. Use it once, for the orders that were here before the connector.">
+                        <button name="action_newsman_sync_orders" type="object"
+                                string="Send all orders" class="btn-secondary"
+                                confirm="Send every confirmed sales order to NewsMAN?"/>
+                    </setting>
+                </block>
+            </xpath>
+        </field>
+    </record>
+</odoo>

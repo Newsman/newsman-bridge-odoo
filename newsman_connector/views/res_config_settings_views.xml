@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="res_config_settings_view_form" model="ir.ui.view">
+        <field name="name">res.config.settings.view.form.inherit.newsman_connector</field>
+        <field name="model">res.config.settings</field>
+        <field name="priority" eval="90"/>
+        <field name="inherit_id" ref="base_setup.res_config_settings_view_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//form" position="inside">
+                <app data-string="NewsMAN" string="NewsMAN" name="newsman_connector"
+                     logo="/mail/static/description/icon.png" groups="base.group_system">
+                    <block title="Account" name="newsman_account">
+                        <setting string="API key"
+                                 help="From NewsMAN, Account &gt; API, in the form &quot;user id-api key&quot;.">
+                            <field name="newsman_api_token" password="True"/>
+                            <div>
+                                <button name="action_newsman_load_lists" type="object"
+                                        string="Save the key and load the lists" class="btn-link"/>
+                            </div>
+                        </setting>
+                        <setting string="List"
+                                 help="The NewsMAN list the contacts and the orders are sent to.">
+                            <field name="newsman_list_id"/>
+                        </setting>
+                        <setting string="Remarketing ID"
+                                 help="Used by the tracking script of the website and by the orders.">
+                            <field name="newsman_remarketing_id"/>
+                            <div>
+                                <button name="action_newsman_load_remarketing_id" type="object"
+                                        string="Get it from NewsMAN" class="btn-link"/>
+                            </div>
+                        </setting>
+                    </block>
+                    <block title="Contacts" name="newsman_contacts">
+                        <setting help="Every hour, the contacts changed since the last run are sent to the list. Contacts without an email and blacklisted emails are never sent.">
+                            <field name="newsman_sync_contacts"/>
+                            <div class="text-muted" invisible="not newsman_contacts_result">
+                                Last sent: <field name="newsman_contacts_result" class="oe_inline"/>
+                            </div>
+                        </setting>
+                        <setting string="Send all contacts"
+                                 help="Sends every contact with an email to the list now. Use it once, for the contacts that were here before the connector.">
+                            <button name="action_newsman_sync_contacts" type="object"
+                                    string="Sync now" class="btn-secondary"
+                                    confirm="Send every contact that has an email to the NewsMAN list?"/>
+                        </setting>
+                    </block>
+                    <block title="Outgoing email" name="newsman_mail">
+                        <setting string="SMTP account ID"
+                                 help="Odoo sends its email through NewsMAN when an outgoing mail server of the kind &quot;NewsMAN API&quot; exists. Fill this in only when the list has several SMTP accounts.">
+                            <field name="newsman_smtp_account_id"/>
+                            <div>
+                                <button name="%(base.action_ir_mail_server_list)d" type="action"
+                                        string="Outgoing mail servers" class="btn-link"/>
+                            </div>
+                        </setting>
+                    </block>
+                    <block title="Webhook" name="newsman_webhook">
+                        <setting help="Unsubscribes, spam complaints and hard bounces reported by NewsMAN are added to the email blacklist.">
+                            <field name="newsman_webhook_enabled"/>
+                        </setting>
+                        <setting string="Webhook secret"
+                                 help="A long random text that is part of the webhook address. NewsMAN does not sign its calls: the secret is what proves a call comes from NewsMAN, so keep the address private.">
+                            <field name="newsman_webhook_secret"/>
+                            <div>
+                                <button name="action_newsman_new_webhook_secret" type="object"
+                                        string="Make a new secret" class="btn-link"
+                                        confirm="The current webhook address stops working. Continue?"/>
+                            </div>
+                            <div class="mt-2" invisible="not newsman_webhook_url">
+                                <div class="text-muted">Give this address to NewsMAN as the webhook of the list:</div>
+                                <field name="newsman_webhook_url" widget="CopyClipboardChar"/>
+                            </div>
+                        </setting>
+                    </block>
+                </app>
+            </xpath>
+        </field>
+    </record>
+</odoo>

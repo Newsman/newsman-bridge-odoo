@@ -1,0 +1,21 @@
+# The coding standard of the addon, with what Odoo's own conventions need.
+line-length = 100
+target-version = "py310"
+
+[lint]
+select = ["E", "W", "F", "I", "N", "UP", "B", "A", "C4", "SIM", "PT", "RET", "PIE", "PERF", "RUF", "S", "T20", "BLE", "FA"]
+ignore = ["S101", "SIM108", "RET505", "PERF203"]
+
+[lint.per-file-ignores]
+"**/tests/**" = ["S", "T20", "N802", "N817", "B018", "PT011", "BLE001", "PT009", "PT027"]
+# Odoo loads the code of a module by importing its packages: the imports are the point.
+"**/__init__.py" = ["F401"]
+# A manifest is one bare dict.
+"**/__manifest__.py" = ["B018"]
+
+[lint.flake8-builtins]
+ignorelist = ["list", "type", "filter", "all", "id", "format", "help", "input"]
+
+[lint.isort]
+known-third-party = ["newsman"]
+known-first-party = ["odoo.addons.newsman_connector*"]
